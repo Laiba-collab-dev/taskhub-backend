@@ -1,17 +1,24 @@
 
-const http = require('http');
+const express = require("express");
+const cors = require("cors");
+require("dotenv").config();
 
-const server = http.createServer((req, res) => {
-    res.writeHead(200, { 'Content-Type': 'text/html' });
+const app = express();
 
-    res.end(`
-        <h1>Hello World!</h1>
-        <h2>Welcome to Node.js</h2>
-        <p>My first Node.js application is running.</p>
-    `);
+app.use(cors());
+app.use(express.json());
+
+// Test route
+app.get("/api/health", (req, res) => {
+    res.json({
+        status: "ok",
+        hostname: require("os").hostname()
+    });
 });
 
-server.listen(3000, () => {
-    console.log('Server running at http://localhost:3000');
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
 });
 

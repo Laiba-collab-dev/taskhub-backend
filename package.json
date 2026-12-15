@@ -1,5 +1,28 @@
 {
+  "name": "taskhub-backend",
+  "version": "1.0.0",
+  "description": "Node.js API for TaskHub",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Laiba-collab-dev/taskhub-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Laiba-collab-dev/taskhub-backend/issues"
+  },
+  "homepage": "https://github.com/Laiba-collab-dev/taskhub-backend#readme",
   "dependencies": {
-    "it": "^1.1.1"
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
   }
 }
